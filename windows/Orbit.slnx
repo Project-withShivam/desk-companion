@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Orbit.Core/Orbit.Core.csproj" />
+  <Project Path="Orbit.Tests/Orbit.Tests.csproj" />
+  <Project Path="Orbit.Tray/Orbit.Tray.csproj" />
+</Solution>

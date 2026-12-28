@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Orbit" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+    </style>
+    <color name="night">#120B2B</color>
+    <color name="puffy_violet">#A594FF</color>
+</resources>

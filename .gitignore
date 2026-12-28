@@ -1,0 +1,19 @@
+# Signing key and passwords live outside the repo (%USERPROFILE%\.orbit). Never commit them.
+*.jks
+*.keystore
+*.p12
+*.pfx
+signing.properties
+local.properties
+state.bin
+*.log
+
+bin/
+obj/
+build/
+dist/
+.gradle/
+.kotlin/
+.vs/
+*.user
+*.apk
